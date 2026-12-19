@@ -58,7 +58,7 @@ python -m http.server 8000
 รองรับ static hosting ทุกเจ้า — **GitHub Pages**, **Netlify**, **Vercel**, **Cloudflare Pages**
 แค่ push โฟลเดอร์ขึ้นไปก็ใช้งานได้ทันที ไม่ต้อง build
 
-🔗 **ใช้งานออนไลน์:** https://olympus-xi.github.io/Cash-Flow/
+🔗 **ใช้งานออนไลน์:** https://saharatyokthuan.github.io/Cash-Flow/
 
 ---
 
